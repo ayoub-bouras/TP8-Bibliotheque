@@ -1,0 +1,7 @@
+﻿.env
+**/.env
+**/vendor/
+**/node_modules/
+**/.phpunit.cache/
+**/storage/*.key
+**/bootstrap/cache/*.php

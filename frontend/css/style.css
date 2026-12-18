@@ -1,0 +1,15 @@
+:root { --primary: #3157d5; --dark: #203b9b; --bg: #f3f6fc; }
+body { background: var(--bg); color: #1d2740; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.app-navbar { background: linear-gradient(100deg, var(--dark), var(--primary)); box-shadow: 0 4px 18px #203b9b22; }
+.eyebrow { color: var(--primary); font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+.stat-card, .panel { background: #fff; border: 1px solid #e8edf7; border-radius: 16px; box-shadow: 0 8px 28px #253d7010; }
+.stat-card { padding: 20px 22px; height: 100%; }
+.stat-label { color: #75809a; font-size: .86rem; font-weight: 600; }
+.stat-value { font-size: 2rem; font-weight: 800; color: var(--dark); }
+.panel-heading { padding: 18px 22px; border-bottom: 1px solid #edf0f6; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.table thead th { background: #f8faff; color: #64708a; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+.table td { padding-top: 14px; padding-bottom: 14px; }
+.btn-primary { background: var(--primary); border-color: var(--primary); }
+.btn-primary:hover { background: var(--dark); border-color: var(--dark); }
+.action-btn { margin-left: 5px; }
+@media (max-width: 576px) { main.container { padding-top: 28px !important; } .panel-heading { padding: 15px; } }
